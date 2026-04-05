@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+.pytest_cache/
+.coverage
+*.h5
+*.npy
+*.npz
+outputs/
+results/
+figures/
+.DS_Store
+.vscode/
+.idea/
